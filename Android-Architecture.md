@@ -11,3 +11,7 @@ Sample APP : https://androidexample.com/Use_MVC_Pattern_To_Create_Very_Basic_Sho
 Desc : https://stackoverflow.com/questions/2056/what-are-mvp-and-mvc-and-what-is-the-difference
 
 Check the answer from **Rahul**
+
+Also : 
+
+https://www.linkedin.com/pulse/difference-between-mvc-mvp-mvvm-swapneel-salunkhe
