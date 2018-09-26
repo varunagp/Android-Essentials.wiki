@@ -62,4 +62,21 @@ Example :
 
 `}  `
 
-15. 
+**15. Strings**
+
+- There are two ways to create string objects in java. One is using new operator and another one is using string literals. The objects created using new operator are stored in the heap memory and objects created using string literals are stored in string constant pool.
+
+  String s1 = new String("abc");//Creating string object using new operator
+  String s2 = "abc";//Creating string object using string literal
+
+- Immutable objects are like constants. You can’t modify them once they are created. They are final in nature. Where as mutable objects, you can perform modifications to them.
+
+- This is main reason why StringBuffer and StringBuilder are introduced. As objects of String class are immutable, objects of **StringBuffer and StringBuilder class are mutable**. **You can change the contents of StringBuffer and StringBuider objects at any time of execution. When you change the content, new objects are not created. Instead of that the changes are applied to existing object. Thus solving memory issues may caused by String class.**
+
+- Any immutable object in java is thread safety. Because they are unchangeable once they are created. Any type of thread can’t change the content of immutable object. This applies to objects of String class also. **Of the StringBuffer and StringBuilder objects, only StringBuffer objects are thread safety. All necessary methods in StringBuffer class are synchronized so that only one thread can enter into it’s object at any point of time. Where as StringBuilder objects are not thread safety.**
+
+- String, StringBuffer and StringBuilder are final classes.
+
+- **equals() method because it compares two string objects based on their content. That provides more logical comparison of two string objects. If you use “==” operator, it checks only references of two objects are equal or not**
+
+- 
