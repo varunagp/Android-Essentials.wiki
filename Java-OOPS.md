@@ -30,4 +30,36 @@ From Java 8 onward you can have a non-abstract method inside interface, prior to
 10. Final method - cannot be overidden
 11. Final variable - cannot change its value
 
-12. 
+12. Exceptions : 
+try, catch and Finally block
+
+Checked/Compile time exceptions : File not found exception.
+Unchecked/Runtime exceptions : Null pointer exception.
+
+Difference between throws and throw keywords, throws is used to postpone the handling of a checked exception and throw is used to invoke an exception explicitly.
+
+13. Static keyword and Static block
+
+14. Super keyword : We can use super keyword to access the data member or field of parent class.
+Example : 
+
+`class Animal{  `
+
+`String color="white";  `
+
+`}  `
+`class Dog extends Animal{  `
+
+`String color="black";  `
+
+`void printColor(){  `
+
+`System.out.println(color);//prints color of Dog class  `
+
+`System.out.println(super.color);//prints color of Animal class  `
+
+`}  `
+
+`}  `
+
+15. 
