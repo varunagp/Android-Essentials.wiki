@@ -1,0 +1,33 @@
+1. Abstraction : Abstraction is implemented in Java using interface and abstract class.
+
+2. Encapsulation : Encapsulation is implemented using four types of access level modifiers: public, protected, no modifier and private.
+
+3. Inheritance : Son inheriting the properties of Mother and Father.
+   - Do it by extends keyword.
+
+4. Polymorphism : Which can take more than one form.
+   - Example a method
+   - Runtime Polymorphism/ dynamic binding : Method overriding is an example of dynamic binding.
+   - Compile time polymorphism/ static binding : Method overloading is an example of static binding.
+
+5. What is the meaning of “IS-A” and “HAS-A” relationship?
+ “IS-A” relationship implies inheritance. A sub class object is said to have “IS-A” relationship with the super class or interface. If class A extends B then A “IS-A” B. It is transitive, that is, if class A extends B and class B extends C then A “IS-A” C. The “instanceof” operator in java determines the “IS-A” relationship.
+
+When a class A has a member reference variable of type B then A “HAS-A” B. It is also known as Aggregation.
+
+6. What is Aggregation?
+Aggregation is also known as “HAS-A” relationship. When class Car has a member reference variable of type Wheel then the relationship between the classes Car and Wheel is known as Aggregation. Aggregation can be understood as “whole to its parts” relationship.
+
+Car is the whole and Wheel is part. Wheel can exist without the Car. Aggregation is a weak association.
+
+7. Can we override the final method in Java? (answer)
+No, you cannot override a final method in Java, final keyword with the method is to prevent method overriding. You use final when you don't want subclass changing the logic of your method by overriding it due to security reason. This is why String class is final in Java. This concept is also used in template design pattern where template method is made final to prevent overriding.
+
+8. Can we have a non-abstract method inside interface? (answer)
+From Java 8 onward you can have a non-abstract method inside interface, prior to that it was not allowed as all method was implicitly public abstract. From JDK 8, you can add static and default method inside an interface.
+
+9. Final class - cannot be extended
+10. Final method - cannot be overidden
+11. Final variable - cannot change its value
+
+12. 
