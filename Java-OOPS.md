@@ -81,50 +81,50 @@ Example :
 
 **- Collection Framework**
 
-- Difference between arraylist and linked list
-- Difference between iterator and list iterator
-- Difference between List and set
+1. - Difference between arraylist and linked list
+2. - Difference between iterator and list iterator
+3. - Difference between List and set
 
 * The List can contain duplicate elements whereas Set includes unique items.
 * The List is an ordered collection which maintains the insertion order whereas Set is an unordered collection which does not preserve the insertion order.
 * The List interface contains a single legacy class which is Vector class whereas Set interface does not have any legacy class.
 * The List interface can allow n number of null values whereas Set interface only allows a single null value.
 
-- difference between HashSet and TreeSet?
+4. - difference between HashSet and TreeSet?
 
 * HashSet maintains no order whereas TreeSet maintains ascending order.
 * HashSet impended by hash table whereas TreeSet implemented by a Tree structure.
 * HashSet performs faster than TreeSet.
 * HashSet is backed by HashMap whereas TreeSet is backed by TreeMap.
 
-- difference between Set and Map?
+5. - difference between Set and Map?
 
 * Set contains values only whereas Map contains key and values both.
 * Set contains unique values whereas Map can contain unique Keys with duplicate values.
 * Set holds a single number of null value whereas Map can include a single null key with n number of null values.
 
-- difference between HashSet and HashMap?
+6. - difference between HashSet and HashMap?
 
 * HashSet contains only values whereas HashMap includes the entry (key, value). HashSet can be iterated, but HashMap needs to convert into Set to be iterated.
 * HashSet implements Set interface whereas HashMap implements the Map interface
 * HashSet cannot have any duplicate value whereas HashMap can contain duplicate values with unique keys.
 * HashSet contains the only single number of null value whereas HashMap can hold a single null key with n number of null values.
 
-- difference between HashMap and TreeMap?
+7. - difference between HashMap and TreeMap?
 
 * HashMap maintains no order, but TreeMap maintains ascending order.
 * HashMap is implemented by hash table whereas TreeMap is implemented by a Tree structure.
 * HashMap can be sorted by Key or value whereas TreeMap can be sorted by Key.
 * HashMap may contain a null key with multiple null values whereas TreeMap cannot hold a null key but can have multiple null values.
 
-- difference between Comparable and Comparator?
+8. - difference between Comparable and Comparator?
 
 1)	Comparable provides only one sort of sequence.	The Comparator provides multiple sorts of sequences.
 2)	It provides one method named compareTo().	It provides one method named compare().
 3)	It is found in java.lang package.	It is located in java.util package.
 4)	If we implement the Comparable interface, The actual class is modified.	The actual class is not changed.
 
-- How to remove duplicates from ArrayList?
+9.- How to remove duplicates from ArrayList?
 
 There are two ways to remove duplicates from the ArrayList.
 
