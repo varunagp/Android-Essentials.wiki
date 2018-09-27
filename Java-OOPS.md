@@ -137,3 +137,93 @@ Empty the ArrayList using clear() method, which will remove all the elements fro
 Now copy all the elements of LinkedHashset to ArrayList.
 
 **More questions - https://www.javatpoint.com/java-collections-interview-questions**
+
+
+Android :
+
+ - Activity Life cycle
+ - Android Architecture
+ - Activity
+ - Fragment
+ - Services
+ - Intent Service
+ - Async Task
+ - Threads
+ - Handlers
+ - Broadcast receivers
+ - Intent - Sticky intent, Pending intent, Implicit and explicit intent
+ - Local broadcast,push notifications
+ - Android architecture components - room etc..
+ - Sqlite and Realm with Syntax
+ - Doze mode in android
+ - Serilization ?
+ - Parcelable ?
+ - Recycler view and list view diff ?
+ - Gradle
+ - RxJava
+ - Retrofit
+ - Butter Knife
+ - Volley
+ - Picasso and Glide
+
+Questions :
+
+1. What happens to ongoing Async task if you rotate the device ?
+
+An AsyncTask is not tied to the life cycle of the Activity that contains it. So, for example, if you start an AsyncTask inside an Activity and the user rotates the device, the Activity will be destroyed (and a new Activity instance will be created) but the AsyncTask will not die but instead goes on living until it completes.
+
+Then, when the AsyncTask does complete, rather than updating the UI of the new Activity, it updates the former instance of the Activity (i.e., the one in which it was created but that is not displayed anymore!). This can lead to an Exception (of the type java.lang.IllegalArgumentException: View not attached to window manager if you use, for instance, findViewById to retrieve a view inside the Activity).
+
+There’s also the potential for this to result in a memory leak since the AsyncTask maintains a reference to the Activity, which prevents the Activity from being garbage collected as long as the AsyncTask remains alive.
+
+How to avoid this ? **Put the AsyncTask in a Fragment.**
+
+2. Modes - Standard, Single top etc.. diff ?
+3. Product flavors
+4. Android 5  vs 6 vs 7 vs 8
+5. Battery Optimizations
+6. Memory Leak
+7. GIT, bitbucket
+8. Gradle ?? - https://www.javapedia.net/Gradle-interview-questions#qanda1664
+
+Kotlin :
+
+ - var and val
+ - data classes
+ - companion
+ - Singleton in Kotlin
+ - Syntax of all - methods, class etc..
+
+General :
+
+ - MVC, MVP and MVVM
+ -
+
+Xarmarin :
+
+- Data binding
+- Observable collection
+
+Flutter :
+
+- Widgets
+- UI 
+
+Data Structures :
+
+ - Linked list
+ - Stack
+ - Queue
+
+Design Patterns :
+
+ - Factory
+ - Abstract factory
+ - Builder
+ - Prototype
+ - Singleton
+ - 
+
+SQL :
+
+- General Queries - CRUD operations
